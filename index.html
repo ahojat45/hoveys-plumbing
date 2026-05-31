@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hovey's Plumbing | Riverside's Most Trusted Plumber Since 1970</title>
+  <meta name="description" content="Hovey's Plumbing — family-owned, 50+ years serving Riverside, Corona, Norco & surrounding areas. Emergency service, drain cleaning, water heaters, re-pipes & more. Call (951) 221-5772." />
+  <meta name="keywords" content="plumber Riverside CA, emergency plumber Riverside, drain cleaning Riverside, water heater repair Riverside, plumbing Norco Corona Eastvale" />
+  <link rel="canonical" href="https://hoveysplumbing.netlify.app/" />
+  <meta property="og:title" content="Hovey's Plumbing | Riverside's Most Trusted Plumber Since 1970" />
+  <meta property="og:description" content="Family-owned, 50+ years of trusted plumbing in Riverside, Corona & Norco. Emergency service available. Call now." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoveysplumbing.netlify.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "Hovey's Plumbing",
+    "description": "Family-owned plumbing company serving Riverside, Corona, Norco, Eastvale and surrounding areas for over 50 years.",
+    "url": "https://hoveysplumbing.netlify.app",
+    "telephone": "+19512215772",
+    "email": "hoveyplumbing@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Norco",
+      "addressRegion": "CA",
+      "postalCode": "92860",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Riverside"},
+      {"@type": "City", "name": "Corona"},
+      {"@type": "City", "name": "Norco"},
+      {"@type": "City", "name": "Eastvale"},
+      {"@type": "City", "name": "Jurupa Valley"}
+    ],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:30"}
+    ],
+    "priceRange": "$$",
+    "foundingDate": "1970",
+    "slogan": "Riverside's Most Trusted Plumber Since 1970"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0d1b2a;
+      --navy-mid: #162437;
+      --blue: #1565c0;
+      --blue-bright: #1976d2;
+      --orange: #f57c00;
+      --orange-bright: #ff9800;
+      --white: #ffffff;
+      --off-white: #f4f6f9;
+      --gray: #8a9ab0;
+      --light-gray: #e8edf4;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(13, 27, 42, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--orange);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo-text span:first-child {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+
+    .logo-text span:last-child {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-phone {
+      color: var(--orange);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      padding: 0.6rem 1.4rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.1s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-bright);
+      transform: translateY(-1px);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 8rem 3rem 4rem;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(21,101,192,0.18) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(245,124,0,0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #0d1b2a 0%, #162437 100%);
+    }
+
+    /* Pipe pattern overlay */
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(245,124,0,0.15);
+      border: 1px solid rgba(245,124,0,0.3);
+      color: var(--orange-bright);
+      padding: 0.4rem 1rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.6s 0.1s ease both;
+    }
+
+    .hero h1 span { color: var(--orange); }
+
+    .hero-sub {
+      font-size: 1.15rem;
+      color: var(--gray);
+      line-height: 1.7;
+      max-width: 500px;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+      animation: fadeUp 0.6s 0.2s ease both;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      animation: fadeUp 0.6s 0.3s ease both;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      padding: 0.75rem 1.8rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border: 1.5px solid rgba(255,255,255,0.25);
+      transition: border-color 0.2s, color 0.2s;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--white);
+      color: var(--white);
+    }
+
+    .btn-primary.large {
+      padding: 0.75rem 2rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 3rem;
+      margin-top: 4rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      animation: fadeUp 0.6s 0.4s ease both;
+    }
+
+    .stat-item {}
+
+    .stat-number {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.8rem;
+      color: var(--orange);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--gray);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 0.25rem;
+    }
+
+    /* Hero visual */
+    .hero-visual {
+      position: absolute;
+      right: -2rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 500px;
+      height: 500px;
+      opacity: 0.12;
+      animation: rotate 40s linear infinite;
+    }
+
+    @keyframes rotate { to { transform: translateY(-50%) rotate(360deg); } }
+
+    /* ===== EMERGENCY BANNER ===== */
+    .emergency-banner {
+      background: linear-gradient(135deg, var(--orange) 0%, #e65100 100%);
+      padding: 1.2rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .emergency-banner p {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .emergency-banner a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 1.1rem;
+      background: rgba(0,0,0,0.2);
+      padding: 0.4rem 1.2rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    .emergency-banner a:hover { background: rgba(0,0,0,0.35); }
+
+    /* ===== SERVICES ===== */
+    .section {
+      padding: 6rem 3rem;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--orange);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      color: var(--gray);
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 500px;
+      font-weight: 300;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5px;
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.06);
+    }
+
+    .service-card {
+      background: var(--navy-mid);
+      padding: 2.5rem;
+      transition: background 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+      transform-origin: left;
+    }
+
+    .service-card:hover { background: #1a2d42; }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    /* ===== WHY US ===== */
+    .why-section {
+      background: var(--navy-mid);
+      padding: 6rem 3rem;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .why-left {}
+
+    .why-points {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .why-point {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+    }
+
+    .why-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      color: var(--orange);
+      line-height: 1;
+      min-width: 2rem;
+    }
+
+    .why-point h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .why-point p {
+      color: var(--gray);
+      font-size: 0.88rem;
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .why-right {
+      background: var(--navy);
+      border: 1.5px solid rgba(255,255,255,0.07);
+      padding: 3rem;
+      position: relative;
+    }
+
+    .why-right::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--orange);
+    }
+
+    .review-stars {
+      color: var(--orange-bright);
+      font-size: 1.2rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.25rem;
+    }
+
+    .review-text {
+      font-size: 1.1rem;
+      line-height: 1.75;
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 1.5rem;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      color: var(--gray);
+      letter-spacing: 0.05em;
+    }
+
+    .review-author strong { color: var(--white); }
+
+    .review-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin: 2rem 0;
+    }
+
+    /* ===== SERVICE AREAS ===== */
+    .areas-section {
+      padding: 6rem 3rem;
+      text-align: center;
+    }
+
+    .areas-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 3rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .area-tag {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 0.6rem 1.4rem;
+      border-radius: 100px;
+      font-size: 0.88rem;
+      color: var(--gray);
+      transition: all 0.2s;
+    }
+
+    .area-tag:hover {
+      background: rgba(245,124,0,0.1);
+      border-color: var(--orange);
+      color: var(--white);
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-section {
+      background: var(--navy-mid);
+      padding: 6rem 3rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      font-size: 1.3rem;
+      min-width: 2rem;
+      margin-top: 0.1rem;
+    }
+
+    .contact-item h4 {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-item p, .contact-item a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .contact-item a:hover { color: var(--orange); }
+
+    .contact-form {
+      background: var(--navy);
+      border: 1.5px solid rgba(255,255,255,0.07);
+      padding: 2.5rem;
+    }
+
+    .contact-form h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.75rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--white);
+      padding: 0.8rem 1rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+      border-radius: 2px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+    }
+
+    .form-group select option { background: var(--navy); }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--orange);
+      color: var(--white);
+      border: none;
+      padding: 1rem;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover { background: var(--orange-bright); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #080f17;
+      padding: 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-copy {
+      color: var(--gray);
+      font-size: 0.82rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 0.82rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--orange); }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .hero { padding: 7rem 1.5rem 4rem; }
+      .hero-visual { display: none; }
+      .hero-stats { gap: 2rem; }
+      .section, .why-section, .areas-section, .contact-section { padding: 4rem 1.5rem; }
+      .why-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .emergency-banner { padding: 1rem 1.5rem; text-align: center; }
+      footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="/" class="logo">
+      <div class="logo-icon">🔧</div>
+      <div class="logo-text">
+        <span>Hovey's Plumbing</span>
+        <span>Since 1970 · Riverside, CA</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#areas">Service Areas</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:9512215772" class="nav-phone">(951) 221-5772</a>
+      <a href="#contact" class="btn-primary">Free Quote</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <svg class="hero-visual" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="250" cy="250" r="200" stroke="white" stroke-width="1"/>
+      <circle cx="250" cy="250" r="160" stroke="white" stroke-width="1"/>
+      <circle cx="250" cy="250" r="120" stroke="white" stroke-width="1"/>
+      <line x1="50" y1="250" x2="450" y2="250" stroke="white" stroke-width="1"/>
+      <line x1="250" y1="50" x2="250" y2="450" stroke="white" stroke-width="1"/>
+      <line x1="109" y1="109" x2="391" y2="391" stroke="white" stroke-width="1"/>
+      <line x1="391" y1="109" x2="109" y2="391" stroke="white" stroke-width="1"/>
+      <rect x="220" y="220" width="60" height="60" rx="4" stroke="white" stroke-width="2"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-badge">⚡ 24/7 Emergency Service Available</div>
+      <h1>Riverside's <span>Most Trusted</span> Plumber</h1>
+      <p class="hero-sub">Family-owned and operated since 1970. Over 50 years of honest, reliable plumbing service for Riverside, Corona, Norco & surrounding communities.</p>
+      <div class="hero-actions">
+        <a href="tel:9512215772" class="btn-primary large">📞 Call Now: (951) 221-5772</a>
+        <a href="#services" class="btn-secondary">View Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Years in Business</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5★</div>
+          <div class="stat-label">Customer Rating</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Emergency Service</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Satisfaction Goal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <p>🚨 Plumbing Emergency? We're Available Now —</p>
+    <a href="tel:9512215772">(951) 221-5772</a>
+    <p>— Fast Response, Riverside & Surrounding Areas</p>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="section-header">
+      <div>
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Full-Service <br>Plumbing Solutions</h2>
+      </div>
+      <p class="section-sub">From a dripping faucet to a full re-pipe — our licensed technicians handle it all, first time, every time.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🚿</div>
+        <h3>Drain Cleaning</h3>
+        <p>Clogged drains cleared fast with professional equipment. Kitchen, bathroom, floor drains — no blockage too tough.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔥</div>
+        <h3>Water Heater Service</h3>
+        <p>Repair, replacement & installation of traditional and tankless water heaters. Hot water back in hours, not days.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💧</div>
+        <h3>Leak Detection & Repair</h3>
+        <p>Slab leaks, pipe leaks, hidden leaks found and fixed before they become disasters. Honest diagnosis guaranteed.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📹</div>
+        <h3>Sewer Camera Inspection</h3>
+        <p>See exactly what's going on underground. Camera inspection gives you real answers before spending a dollar.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h3>Re-Pipes & Re-Routes</h3>
+        <p>Full copper & PEX re-piping for older homes. We reroute pipes cleanly, with minimal disruption to your walls.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💪</div>
+        <h3>Hydro Jetting</h3>
+        <p>High-pressure water jetting blasts through grease, scale, and roots. The deepest clean possible for your drains.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏢</div>
+        <h3>Commercial Plumbing</h3>
+        <p>Large-scale commercial jobs done right. Compressed air piping, pro press fittings, and full commercial installs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚽</div>
+        <h3>Faucet & Toilet Repair</h3>
+        <p>Fast, affordable faucet and toilet installation, repair, and replacement. No job too small for our team.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏗️</div>
+        <h3>Bathroom Remodels</h3>
+        <p>Full bathroom plumbing for remodels — relocate fixtures, new rough-in, shower pans, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-section" id="why-us">
+    <div class="why-grid">
+      <div class="why-left">
+        <div class="section-label">Why Hovey's</div>
+        <h2 class="section-title">We've Earned Our Reputation</h2>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="why-num">01</div>
+            <div>
+              <h4>Family-Owned Since 1970</h4>
+              <p>Brian Hovey and his team treat your home like their own. Over 50 years of personal, accountable service — not a call center, not a franchise.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">02</div>
+            <div>
+              <h4>We Fix It Right the First Time</h4>
+              <p>Our techs diagnose before they dig. Clear communication about what's needed and why — no upsells, no surprises on the invoice.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">03</div>
+            <div>
+              <h4>Emergency Service Available</h4>
+              <p>Plumbing doesn't wait for business hours. When you have a leak or a burst pipe, we respond fast — because we know every minute counts.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">04</div>
+            <div>
+              <h4>Fair, Transparent Pricing</h4>
+              <p>You'll know the cost before we start. No surprise fees, no inflated quotes. Honest work at honest prices — always.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-right">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Hovey has always been on time and has always been my go-to plumber. The techs communicate clearly about what's needed and follow up after the work. Try them once and you'll use them for everything."</p>
+        <p class="review-author"><strong>Moneywise Property Management</strong> — via Google</p>
+
+        <hr class="review-divider">
+
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"As a single mom, they've saved me from both disaster and scams. Timely, dependable, reasonable, kind, and trustworthy — the very height of professionalism."</p>
+        <p class="review-author"><strong>Karynn K.</strong> — via Google</p>
+
+        <hr class="review-divider">
+
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best plumbers in the area. Very professional and helpful. Always use Hovey when we have a plumbing problem."</p>
+        <p class="review-author"><strong>Gary D.</strong> — via Google</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section class="areas-section" id="areas">
+    <div class="section-label">Coverage</div>
+    <h2 class="section-title">We Come to You</h2>
+    <p class="section-sub" style="margin: 1rem auto 0; text-align:center;">Serving the entire Inland Empire and surrounding communities.</p>
+    <div class="areas-grid">
+      <div class="area-tag">Riverside</div>
+      <div class="area-tag">Corona</div>
+      <div class="area-tag">Norco</div>
+      <div class="area-tag">Eastvale</div>
+      <div class="area-tag">Jurupa Valley</div>
+      <div class="area-tag">Chino</div>
+      <div class="area-tag">Ontario</div>
+      <div class="area-tag">Moreno Valley</div>
+      <div class="area-tag">Perris</div>
+      <div class="area-tag">Lake Elsinore</div>
+      <div class="area-tag">Temecula</div>
+      <div class="area-tag">Murrieta</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Get Your Free Plumbing Quote</h2>
+        <p class="section-sub">Call us directly or fill out the form — we'll get back to you fast. Emergency? Call right now.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:9512215772">(951) 221-5772</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:hoveyplumbing@gmail.com">hoveyplumbing@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>P.O. Box 204, Norco, CA 92860</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Fri: 8:00am – 4:30pm<br>Emergency service available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Request a Free Quote</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Brian" />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Smith" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="(951) 000-0000" />
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Drain Cleaning</option>
+            <option>Water Heater Repair / Replacement</option>
+            <option>Leak Detection & Repair</option>
+            <option>Sewer Camera Inspection</option>
+            <option>Re-Pipe or Re-Route</option>
+            <option>Hydro Jetting</option>
+            <option>Faucet / Toilet Repair</option>
+            <option>Bathroom Remodel</option>
+            <option>Commercial Plumbing</option>
+            <option>Emergency Service</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us About Your Issue</label>
+          <textarea placeholder="Briefly describe what's going on..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="alert('Thank you! We will contact you shortly.')">Get My Free Quote →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-copy">© 2026 Hovey's Plumbing · Norco, CA 92860 · Family-Owned Since 1970</p>
+    <ul class="footer-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#areas">Service Areas</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:9512215772">(951) 221-5772</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
